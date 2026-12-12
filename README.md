@@ -2,7 +2,7 @@
 
 ## 📌 Overview  
 This repository contains the code and supplementary materials for the paper:  
-Title: **A Clinically Anchored Radiomics Dictionary for Explainable TI-RADS–Based Thyroid Nodule Classification in Ultrasound; Dictionary Version TU1.0**
+{Salmanpour, M., Taeb, S., Jouzdani, A.F., Ayazi, M., Saffarian, S.H., Maghsudi, M., Hacihaliloglu, I. and Rahmim, A., 2026. A clinically anchored radiomics dictionary for explainable TI-RADS–based thyroid nodule classification in ultrasound; dictionary version TU1. 0. European Journal of Radiology, p.113014.}
 
 
 This study develops and validates an interpretable radiomics framework for thyroid ultrasound by connecting quantitative radiomic features with TI-RADS categories through a clinically informed dictionary. Using 5,542 nodules from multicenter datasets, the framework combines expert knowledge, SHAP validation, and robust machine learning evaluation to support reliable and clinically meaningful thyroid nodule classification.
